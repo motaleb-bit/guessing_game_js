@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(circle at 12% 18%, #16b693, transparent 35%),
+    radial-gradient(circle at 92% 85%, #c6242c, transparent 38%), #0d091a;
+}
+[hidden] {
+  display: none !important;
+}
+
+/* common part end */
+
+.resultSection,
+.playerTwoNumberSection,
+.playerTwoSection,
+.playerOneNumberSection,
+.playerOneSection {
+  background-color: rgb(114, 29, 188);
+  padding: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2e2854, #201b39, #251637);
+  border-radius: 20px;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.resultHeading,
+.playerTwoNumberHeading,
+.playerTwoHeading,
+.playerOneNumberHeading,
+.playerOneHeading {
+  font-size: 50px;
+  padding-bottom: 20px;
+  display: block;
+  color: aliceblue;
+}
+
+.playerTwoNumberInput,
+.playerTwoInput,
+.playerOneNumberInput,
+.playerOneInput {
+  margin-bottom: 30px;
+  width: 400px;
+  border-radius: 50px;
+  padding: 10px;
+  border: 1px solid #de256f;
+  background: #17d22c;
+  color: aliceblue;
+}
+input:focus,
+input:focus-visible {
+  outline: none;
+  border: 1px solid #4007b1;
+  box-shadow: 0 0 12px #9a304c;
+}
+
+.playerTwoNumberButton,
+.playerTwoButton,
+.playerOneNumberButton,
+.playerOneButton {
+  display: block;
+  padding: 14px 40px;
+  border: none;
+  border-radius: 50px;
+  background: #3e11b1;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.playerTwoNumberButton:hover,
+.playerTwoButton:hover,
+.playerOneNumberButton:hover,
+.playerOneButton:hover {
+  background: #3a0dad;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(40, 211, 108, 0.5);
+}
+
+.playerTwoNumberErrorMessage,
+.playerTwoErrorMessage,
+.playerOneNumberErrorMessage,
+.playerOneErrorMessage {
+  font-size: 15px;
+  padding-top: 20px;
+  color: aliceblue;
+
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.resultWinPlayerName {
+  font-size: 20px;
+  color: aliceblue;
+}

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Guessing Game</title>
+
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
+  </head>
+
+  <body>
+    <main>
+      <!-- player one name start -->
+      <div
+        id="playerOneSection"
+        class="playerOneSection"
+      >
+        <h1
+          id="playerOneHeading"
+          class="playerOneHeading"
+        >
+          Wanna Play Game?
+        </h1>
+        <input
+          type="text"
+          class="playerOneInput"
+          id="playerOneInput"
+          placeholder="Give your name"
+        />
+        <button
+          class="playerOneButton"
+          id="playerOneButton"
+        >
+          Start game
+        </button>
+        <h2
+          id="playerOneErrorMessage"
+          class="playerOneErrorMessage"
+          hidden
+        >
+          Name Is Missing
+        </h2>
+      </div>
+      <!-- player one name end-->
+
+      <!-- player one Number start -->
+      <div
+        class="playerOneNumberSection"
+        id="playerOneNumberSection"
+        hidden
+      >
+        <h2
+          class="playerOneNumberHeading"
+          id="playerOneNumberHeading"
+        >
+          Player - 1
+        </h2>
+        <input
+          type="text"
+          id="playerOneNumberInput"
+          class="playerOneNumberInput"
+          placeholder="Give a number"
+        />
+        <button
+          id="playerOneNumberButton"
+          class="playerOneNumberButton"
+        >
+          Let’s Play
+        </button>
+        <h2
+          class="playerOneNumberErrorMessage"
+          id="playerOneNumberErrorMessage"
+          hidden
+        >
+          Please give a number
+        </h2>
+      </div>
+      <!-- player one Number end-->
+
+      <!-- player two name Start-->
+      <div
+        id="playerTwoSection"
+        class="playerTwoSection"
+        hidden
+      >
+        <h1
+          id="playerTwoHeading"
+          class="playerTwoHeading"
+        >
+          Player - 2 Name
+        </h1>
+        <input
+          type="text"
+          class="playerTwoInput"
+          id="playerTwoInput"
+          placeholder="Give your name"
+        />
+        <button
+          class="playerTwoButton"
+          id="playerTwoButton"
+        >
+          Start game
+        </button>
+        <h2
+          id="playerTwoErrorMessage"
+          class="playerTwoErrorMessage"
+          hidden
+        >
+          Name Is Missing
+        </h2>
+      </div>
+      <!-- player two name end-->
+
+      <!-- player two Number start-->
+      <div
+        class="playerTwoNumberSection"
+        id="playerTwoNumberSection"
+        hidden
+      >
+        <h2
+          class="playerTwoNumberHeading"
+          id="playerTwoNumberHeading"
+        >
+          Player - 2
+        </h2>
+        <input
+          type="text"
+          id="playerTwoNumberInput"
+          class="playerTwoNumberInput"
+          placeholder="Give a number"
+        />
+        <button
+          id="playerTwoNumberButton"
+          class="playerTwoNumberButton"
+        >
+          Let’s Play
+        </button>
+        <h2
+          class="playerTwoNumberErrorMessage"
+          id="playerTwoNumberErrorMessage"
+          hidden
+        >
+          Please give a number
+        </h2>
+      </div>
+      <!-- player two Number end-->
+
+      <!-- player two Number start-->
+      <!-- player two Number end-->
+
+      <!--  result start-->
+      <div
+        class="resultSection"
+        id="resultSection"
+        hidden
+      >
+        <h2
+          class="resultHeading"
+          id="resultHeading"
+        >
+          Result
+        </h2>
+
+        <h3
+          class="resultWinPlayerName"
+          id="resultWinPlayerName"
+          hidden
+        >
+          Player - Win
+        </h3>
+      </div>
+      <!--  result end-->
+
+      <!-- player two Number start-->
+      <!-- player two Number end-->
+    </main>
+
+    <script
+      src="./main.js"
+      defer
+    ></script>
+    <!-- defer = html load hawar por javascript load hobe -->
+  </body>
+</html>
